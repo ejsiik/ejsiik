@@ -1,8 +1,11 @@
-<h1 align="center">👋 Hi there, I'm Dawid Wydra</h1>
-<h3 align="center">.NET Developer • Mobile & Web Engineer • DevOps Enthusiast</h3>
+# 👋 Hi, I'm Dawid
 
-<p align="center">
-  <a href="https://github.com/ejsiik">
-    <img src="https://komarev.com/ghpvc/?username=ejsiik&color=brightgreen" />
-  </a>
-</p>
+**.NET Developer (Full Stack)** based in Poznań, Poland.
+
+I build APIs and web apps with ASP.NET Core and Blazor, and take care of everything around them: databases, Docker, CI/CD pipelines and security.
+
+**Tech I use daily:** C# · .NET · ASP.NET Core · Blazor · EF Core · PostgreSQL · SQL Server · Redis · Hangfire · Docker · Forgejo / GitHub Actions · xUnit · Testcontainers
+
+Currently growing towards software architecture.
+
+📫 [LinkedIn](https://www.linkedin.com/in/wydra-dawid/) · daw.wydra@gmail.com
